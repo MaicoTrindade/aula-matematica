@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Estudo de Operações Aritméticas</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="responsivo.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Estudo de Operações Aritméticas</h1>
+
+    <label for="grade">Selecione o ano escolar (1 a 9):</label>
+    <select id="grade">
+      <option value="1">1º Ano</option>
+      <option value="2">2º Ano</option>
+      <option value="3">3º Ano</option>
+      <option value="4">4º Ano</option>
+      <option value="5">5º Ano</option>
+      <option value="6">6º Ano</option>
+      <option value="7">7º Ano</option>
+      <option value="8">8º Ano</option>
+      <option value="9">9º Ano</option>
+    </select>
+
+    <label for="operation">Escolha a operação aritmética:</label>
+    <select id="operation">
+      <option value="random">Aleatória</option>
+      <option value="+">Adição (+)</option>
+      <option value="-">Subtração (-)</option>
+      <option value="*">Multiplicação (×)</option>
+      <option value="/">Divisão (÷)</option>
+    </select>
+
+    <button id="generateBtn">Gerar Exercício</button>
+
+    <div class="exercise" id="exercise"></div>
+
+    <input type="number" id="answer" placeholder="Digite sua resposta" autocomplete="off"/>
+    <button id="checkBtn">Verificar Resposta</button>
+
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
